@@ -1,3 +1,9 @@
-**url**: http://plazacam.studentaffairs.duke.edu/view/viewer_index.shtml?id=18511  
-**status**: working with Paparazzo  
+## Working with Paparazzo
 
+AXIS P1346 Network Camera
+http://plazacam.studentaffairs.duke.edu/view/viewer_index.shtml?id=18511  
+
+## Not tested
+
+AXIS P1343 Network Camera
+http://96.10.1.168/view/viewer_index.shtml?id=3371540
