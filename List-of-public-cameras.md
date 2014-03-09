@@ -1,9 +1,9 @@
 ### Working with Paparazzo
 
 AXIS P1346 Network Camera  
-http://plazacam.studentaffairs.duke.edu/view/viewer_index.shtml?id=18511  
+http://plazacam.studentaffairs.duke.edu/mjpg/video.mjpg  
 
-### Error: Couldn't find a boundary string. Falling back to --myboundary.
+### Couldn't find MJPG path
 
 AXIS P1343 Network Camera  
 http://96.10.1.168/view/viewer_index.shtml?id=3371540  
