@@ -10,6 +10,14 @@ http://plazacam.studentaffairs.duke.edu/mjpg/video.mjpg
 
 Paparazzo can use this [webcam server](http://www.lavrsen.dk/foswiki/bin/view/Motion/MotionGuideBasicFeatures#Webcam_Server) feature of Motion to provide a bandwith-limited video stream from any video camera.
 
+The MJPEG boundaries look like this:
+
+    --BoundaryString
+    Content-type: image/jpeg
+    Content-Length:       22067
+    
+    ÿØÿà..JFIF..........ÿÛ.C.
+    ...etc.
 
 ### Couldn't find MJPG path
 
