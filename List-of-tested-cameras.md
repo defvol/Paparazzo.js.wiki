@@ -19,6 +19,8 @@ The MJPEG boundaries look like this:
     ÿØÿà..JFIF..........ÿÛ.C.
     ...etc.
 
+A small test file is available for [download](http://fbcs.co.uk/wp-content/uploads/motionchunks.dat).
+
 ### Couldn't find MJPG path
 
 #### AXIS P1343 Network Camera  
