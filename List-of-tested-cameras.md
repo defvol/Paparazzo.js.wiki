@@ -4,6 +4,10 @@
 
 http://plazacam.studentaffairs.duke.edu/mjpg/video.mjpg  
 
+#### Unknown (provided by: @quartarian)
+
+http://195.67.26.73/mjpg/video.mjpg?camera=1
+
 #### Non-IP Cameras
 
 [Motion](http://www.lavrsen.dk/foswiki/bin/view/Motion/WebHome) is a program that monitors the video signal from a wide range of cameras, including simple connected by video capture cards or USB devices.  As well as detecting motion in the video images, it can provide an MJPEG stream on a network socket, thus effectively converting the camera into an IP camera.
